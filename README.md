@@ -1,34 +1,28 @@
 # Hi, I'm Samir Hendawy! 👋
 **Data Analyst | Machine Learning Engineer**
 
-I am a results-driven Data Analyst specializing in transforming raw, complex datasets into actionable strategic insights. My expertise spans from building high-end Excel BI solutions to developing End-to-End Machine Learning models and automated data pipelines.
+I am a data professional driven by the challenge of extracting meaningful patterns from complex datasets. Whether I'm building predictive models in **Python**, architecting data warehouses in **SQL**, or designing executive dashboards, my focus is always on delivering **actionable business value**.
 
 ---
 
-### 🛠️ Technical Toolkit
+### 🛠️ Technical Expertise
 
-#### **Data Analysis & Visualization**
-* **Advanced Excel**: Power Query, Power Pivot, DAX modeling, and interactive dashboards.
-* **BI Tools**: Power BI & Tableau for storytelling and executive reporting.
-* **Python**: (NumPy, Pandas, Matplotlib, Seaborn, Plotly) for EDA and visualizations.
-
-#### **Data Engineering & Machine Learning**
-* **SQL**: Proficient in MySQL and Microsoft SQL Server for data manipulation.
-* **End-to-End ML**: Building, evaluating, and deploying predictive models.
-* **Data Warehousing**: Implementing Star Schema architectures and ETL processes.
-* **Web Scraping**: Extracting structured data from web sources for analysis.
+* **Programming & Scripting**: Advanced Python (Pandas, NumPy, Scikit-learn) for End-to-End Machine Learning and Web Scraping.
+* **Data Architecture**: Designing robust data models (Star Schema/Snowflake) to ensure data integrity and high-performance analytics.
+* **Database Management**: Expert-level SQL (MySQL, MS SQL Server) for ETL and complex querying.
+* **Business Intelligence**: Crafting professional visualizations and automated reporting systems across multiple platforms (Excel, Power BI, Tableau).
 
 ---
 
-### 🚀 Featured Projects
+### 📈 Featured Impact
 
-#### 1. 🤖 End-to-End Machine Learning Projects
-* Check out my **[Repositories](https://github.com/SamirHendawy?tab=repositories)** for a collection of ML models where I handle everything from Data Cleaning and Feature Engineering to Model Deployment.
+#### **Business Performance Analysis**
+* Delivered a full-scale BI solution analyzing **$105M in revenue**, identifying a **16.12% YoY growth**.
+* Conducted supply chain risk assessment, identifying that **36% of revenue** was concentrated in the top 3 suppliers.
+* Analyzed payment behaviors showing a **90% card-adoption rate**, leading to strategic digital transformation recommendations.
 
-#### 2. 📊 E-commerce Revenue Analysis (Excel & PowerPoint)
-* **Core Achievement**: Analyzed **$105M** in transactional data with a **16.12% YoY growth**.
-* **Key Discovery**: Identified that **90% of transactions are card-based**, recommending targeted digital loyalty programs.
-* **Risk Management**: Highlighted that the **top 3 suppliers control 36% of revenue**, leading to strategic diversification recommendations.
+#### **Machine Learning & Predictive Modeling**
+* Developed several **End-to-End ML projects** (Check my [Repositories](https://github.com/SamirHendawy?tab=repositories)) focused on solving real-world classification and regression problems.
 
 ---
 
