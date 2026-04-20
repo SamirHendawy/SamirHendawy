@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/samir-hendawy-530124231">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://www.kaggle.com/samirhendawy">
+  <a href="https://www.kaggle.com/samerhendawy">
     <img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=SamirHendawy&style=for-the-badge&color=blue" alt="Profile Views"/>
@@ -83,21 +83,6 @@ I'm a **Artificial Intelligence graduate** passionate about the full data lifecy
 
 ---
 
-## 📈 Featured Impact
-
-### 💼 Business Performance Analysis
-- Delivered a full-scale BI solution analyzing **$105M in revenue**, uncovering **16.12% YoY growth**
-- Identified supply chain risk: **top 3 suppliers concentrated 36% of revenue**
-- Revealed a **90% card-adoption rate** in payment behavior → led to strategic digital transformation recommendations
-
-### 🤖 Machine Learning Projects
-- Built several **end-to-end ML projects** covering classification & regression on real-world datasets
-- Deployed models using **Streamlit** and **FastAPI** for live inference
-
-> 🔗 Check out all my projects → [Repositories](https://github.com/SamirHendawy?tab=repositories)
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -122,7 +107,7 @@ I'm a **Artificial Intelligence graduate** passionate about the full data lifecy
     <img src="https://img.shields.io/badge/LinkedIn-Samir%20Hendawy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://www.kaggle.com/samirhendawy">
+  <a href="https://www.kaggle.com/samerhendawy">
     <img src="https://img.shields.io/badge/Kaggle-Samir%20Hendawy-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
   </a>
 </p>
